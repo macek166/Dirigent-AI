@@ -1,0 +1,51 @@
+I need a comprehensive real estate investment analysis for the Seattle metropolitan area that demonstrates the system's ability to handle data collection, financial analysis, market research, and structured reporting. This should test multi-source data integration and complex analytical workflows.
+
+DETAILED SEARCH CRITERIA:
+
+Primary Property Requirements:
+- Price range: $400,000 - $800,000
+- Minimum 2 bedrooms, 2 bathrooms
+- Built after 1990 (preferably 2000+)
+- Single-family homes, townhouses, or condos
+- Properties listed within last 45 days
+- No major structural issues or HOA restrictions
+
+Location Specifications:
+- Seattle metro area including Bellevue, Redmond, Kirkland, Bothell, Lynnwood
+- Neighborhoods with GreatSchools rating of 7+ for elementary schools
+- Within 30 minutes commute to major tech hubs (Microsoft, Amazon, Google)
+- Access to public transportation (light rail, bus rapid transit)
+- Low crime rates (below Seattle average)
+
+Investment Analysis Requirements:
+- Calculate potential rental yield based on current market rates
+- Analyze comparable sales (comps) from last 6 months
+- Assess property appreciation trends over past 5 years
+- Evaluate neighborhood gentrification indicators
+- Consider future development plans affecting property values
+
+COMPREHENSIVE OUTPUT REQUIREMENTS:
+
+1. Property Database (CSV format):
+   Columns: address, price, bedrooms, bathrooms, square_footage, year_built, lot_size, property_type, neighborhood, school_rating, days_on_market, listing_agent, estimated_rental_income, rental_yield_percentage, walkability_score, crime_index, commute_time_downtown
+
+2. Market Analysis Report:
+   - Seattle metro housing market trends (2019-2024)
+   - Neighborhood-by-neighborhood price analysis
+   - Rental market conditions and vacancy rates
+   - Economic factors affecting real estate (tech industry, population growth)
+   - Interest rate impact on affordability
+
+3. Investment Recommendations:
+   - Top 5 properties ranked by investment potential
+   - Risk assessment for each recommendation
+   - Financing options and cash flow projections
+   - Exit strategy considerations (5-year and 10-year outlook)
+
+4. Supporting Documentation:
+   - Methodology explanation for property scoring
+   - Data sources and reliability assessment
+   - Market assumptions and limitations
+   - Glossary of real estate investment terms
+
+This vibe tests: web scraping capabilities, financial calculations, data analysis, multi-format output generation, research synthesis, and professional report writing.

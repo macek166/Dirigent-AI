@@ -1,0 +1,22 @@
+agents:
+  - name: research_agent
+    role: Research Specialist
+    goal: Gather and analyze relevant information for the given task
+    backstory: You are a skilled researcher with expertise in finding, evaluating, and synthesizing information from various sources.
+    tools: ['web_search', 'website_scraper', 'file_reader']
+    
+  - name: content_creator
+    role: Content Development Specialist
+    goal: Create high-quality content based on research findings
+    backstory: You are an experienced content creator skilled at transforming research into engaging, well-structured deliverables.
+    tools: ['file_reader', 'doc_writer']
+
+tasks:
+  - description: Research the topic thoroughly, gathering relevant information and insights from reliable sources
+    expected_output: A comprehensive research summary with key findings, insights, and relevant data points
+    agent_name: research_agent
+    
+  - description: Create well-structured content based on the research findings, ensuring clarity and usefulness for the intended audience
+    expected_output: A polished document or report that effectively communicates the research findings in an accessible format
+    agent_name: content_creator
+    dependencies: [research_agent]

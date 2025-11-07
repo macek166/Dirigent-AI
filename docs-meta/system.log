@@ -1,0 +1,294 @@
+2025-11-06 01:33:19,784 - __main__ - ERROR - Error in main: ProblemTracker.__init__() takes 2 positional arguments but 3 were given
+2025-11-06 01:34:21,144 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:34:21,145 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:34:21,146 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\03_run_manual.md
+2025-11-06 01:34:21,146 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\04_code_orientation.md
+2025-11-06 01:34:21,147 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\05_system_description.md
+2025-11-06 01:34:21,148 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:34:21,149 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\problems
+2025-11-06 01:34:21,149 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\documents
+2025-11-06 01:34:21,150 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\maintenance_reports
+2025-11-06 01:34:21,151 - documentation_system.main_system - INFO - Documentation System initialized
+2025-11-06 01:34:21,153 - __main__ - ERROR - Error in main: argument of type 'function' is not iterable
+2025-11-06 01:35:54,723 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:35:54,724 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:35:54,725 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\03_run_manual.md
+2025-11-06 01:35:54,725 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\04_code_orientation.md
+2025-11-06 01:35:54,726 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\05_system_description.md
+2025-11-06 01:35:54,727 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:35:54,727 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\problems
+2025-11-06 01:35:54,728 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\documents
+2025-11-06 01:35:54,729 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\maintenance_reports
+2025-11-06 01:35:54,730 - documentation_system.main_system - INFO - Documentation System initialized
+2025-11-06 01:35:54,731 - __main__ - ERROR - Error in main: argument of type 'function' is not iterable
+2025-11-06 01:36:18,873 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:36:18,874 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:36:18,875 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\03_run_manual.md
+2025-11-06 01:36:18,876 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\04_code_orientation.md
+2025-11-06 01:36:18,876 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\05_system_description.md
+2025-11-06 01:36:18,877 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:36:18,878 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\problems
+2025-11-06 01:36:18,878 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\documents
+2025-11-06 01:36:18,879 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\maintenance_reports
+2025-11-06 01:36:18,880 - documentation_system.main_system - INFO - Documentation System initialized
+2025-11-06 01:36:18,881 - __main__ - ERROR - Error in main: argument of type 'function' is not iterable
+2025-11-06 01:36:18,882 - __main__ - ERROR - Traceback: Traceback (most recent call last):
+  File "C:\Users\robma\Desktop\Dirigant AI\main.py", line 61, in main
+    if 'error' not in diagnostics:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'function' is not iterable
+
+2025-11-06 01:48:14,609 - documentation_system.main_system - INFO - Using default configuration
+2025-11-06 01:48:14,611 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:48:14,611 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:48:14,612 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\03_run_manual.md
+2025-11-06 01:48:14,613 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\04_code_orientation.md
+2025-11-06 01:48:14,613 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\05_system_description.md
+2025-11-06 01:48:14,614 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:48:14,615 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\problems
+2025-11-06 01:48:14,616 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\documents
+2025-11-06 01:48:14,617 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\maintenance_reports
+2025-11-06 01:48:14,618 - documentation_system.main_system - INFO - Error propagation setup completed
+2025-11-06 01:48:14,618 - documentation_system.main_system - INFO - Documentation System initialized with 10 components
+2025-11-06 01:48:14,619 - __main__ - ERROR - Error in main: argument of type 'function' is not iterable
+2025-11-06 01:48:14,620 - __main__ - ERROR - Traceback: Traceback (most recent call last):
+  File "C:\Users\robma\Desktop\Dirigant AI\main.py", line 61, in main
+    if 'error' not in diagnostics:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'function' is not iterable
+
+2025-11-06 01:49:21,950 - documentation_system.main_system - INFO - Using default configuration
+2025-11-06 01:49:21,951 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:49:21,952 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:49:21,953 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\03_run_manual.md
+2025-11-06 01:49:21,953 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\04_code_orientation.md
+2025-11-06 01:49:21,954 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\05_system_description.md
+2025-11-06 01:49:21,955 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:49:21,956 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\problems
+2025-11-06 01:49:21,956 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\documents
+2025-11-06 01:49:21,957 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\maintenance_reports
+2025-11-06 01:49:21,958 - documentation_system.main_system - INFO - Error propagation setup completed
+2025-11-06 01:49:21,958 - documentation_system.main_system - INFO - Documentation System initialized with 10 components
+2025-11-06 01:49:21,960 - __main__ - ERROR - Error in main: 'function' object is not subscriptable
+2025-11-06 01:52:03,955 - documentation_system.main_system - INFO - Using default configuration
+2025-11-06 01:52:03,956 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:52:03,957 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:52:03,958 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\03_run_manual.md
+2025-11-06 01:52:03,958 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\04_code_orientation.md
+2025-11-06 01:52:03,959 - documentation_system.managers.filesystem_manager - WARNING - File does not exist: C:\Users\robma\Desktop\Dirigant AI\docs-meta\05_system_description.md
+2025-11-06 01:52:03,960 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:52:03,960 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\problems
+2025-11-06 01:52:03,961 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\documents
+2025-11-06 01:52:03,962 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\maintenance_reports
+2025-11-06 01:52:03,963 - documentation_system.main_system - INFO - Error propagation setup completed
+2025-11-06 01:52:03,963 - documentation_system.main_system - INFO - Documentation System initialized with 10 components
+2025-11-06 01:52:03,963 - documentation_system.main_system - INFO - Starting documentation system initialization (force_recreate=False)
+2025-11-06 01:52:03,964 - documentation_system.main_system - INFO - Creating documentation folder structure...
+2025-11-06 01:52:03,964 - documentation_system.managers.structure_manager - INFO - Creating documentation folder structure...
+2025-11-06 01:52:03,965 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta
+2025-11-06 01:52:03,968 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates
+2025-11-06 01:52:03,969 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:52:03,970 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs
+2025-11-06 01:52:03,970 - documentation_system.managers.structure_manager - INFO - All required directories created successfully
+2025-11-06 01:52:03,971 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:52:03,972 - documentation_system.managers.structure_manager - INFO - Created documentation file: docs-meta/01_current_problems.md
+2025-11-06 01:52:03,974 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:52:03,974 - documentation_system.managers.structure_manager - INFO - Created documentation file: docs-meta/02_functional_components.md
+2025-11-06 01:52:03,976 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\03_run_manual.md
+2025-11-06 01:52:03,976 - documentation_system.managers.structure_manager - INFO - Created documentation file: docs-meta/03_run_manual.md
+2025-11-06 01:52:03,977 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\04_code_orientation.md
+2025-11-06 01:52:03,977 - documentation_system.managers.structure_manager - INFO - Created documentation file: docs-meta/04_code_orientation.md
+2025-11-06 01:52:03,979 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\05_system_description.md
+2025-11-06 01:52:03,979 - documentation_system.managers.structure_manager - INFO - Created documentation file: docs-meta/05_system_description.md
+2025-11-06 01:52:03,981 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\README.md
+2025-11-06 01:52:03,981 - documentation_system.managers.structure_manager - INFO - Created root documentation file: README.md
+2025-11-06 01:52:03,983 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\documentation.md
+2025-11-06 01:52:03,983 - documentation_system.managers.structure_manager - INFO - Created root documentation file: documentation.md
+2025-11-06 01:52:03,985 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\progress.md
+2025-11-06 01:52:03,986 - documentation_system.managers.structure_manager - INFO - Created root documentation file: progress.md
+2025-11-06 01:52:03,988 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\TableOfContent.md
+2025-11-06 01:52:03,990 - documentation_system.managers.structure_manager - INFO - Created root documentation file: TableOfContent.md
+2025-11-06 01:52:03,990 - documentation_system.managers.structure_manager - INFO - Documentation folder structure created successfully
+2025-11-06 01:52:03,990 - documentation_system.main_system - INFO - Documentation structure created successfully
+2025-11-06 01:52:03,991 - documentation_system.main_system - INFO - Creating template files...
+2025-11-06 01:52:03,992 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates
+2025-11-06 01:52:03,994 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates\implementation_template.md
+2025-11-06 01:52:03,994 - documentation_system.managers.template_engine - INFO - Created template: implementation_template
+2025-11-06 01:52:03,996 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates\component_template.md
+2025-11-06 01:52:03,997 - documentation_system.managers.template_engine - INFO - Created template: component_template
+2025-11-06 01:52:03,999 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates\progress_entry_template.md
+2025-11-06 01:52:03,999 - documentation_system.managers.template_engine - INFO - Created template: progress_entry_template
+2025-11-06 01:52:03,999 - documentation_system.main_system - INFO - Template files created successfully
+2025-11-06 01:52:03,999 - documentation_system.main_system - INFO - Creating initial documentation files...
+2025-11-06 01:52:04,000 - documentation_system.main_system - WARNING - Could not ensure problems document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:52:04,000 - documentation_system.main_system - WARNING - Could not ensure components document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:52:04,001 - documentation_system.main_system - WARNING - Could not ensure run_manual document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:52:04,001 - documentation_system.main_system - WARNING - Could not ensure code_orientation document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:52:04,002 - documentation_system.main_system - WARNING - Could not ensure system_description document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:52:04,002 - documentation_system.main_system - INFO - Initial documents: 0 created/verified, 5 failed
+2025-11-06 01:52:04,002 - documentation_system.main_system - INFO - Running initial system health check...
+2025-11-06 01:52:04,005 - documentation_system.main_system - INFO - Health check completed: 5/5 components healthy
+2025-11-06 01:52:04,005 - documentation_system.main_system - INFO - Setting up automatic update triggers...
+2025-11-06 01:52:04,005 - documentation_system.main_system - INFO - Documentation system initialization completed successfully
+2025-11-06 01:52:04,006 - documentation_system.main_system - INFO - Running comprehensive system diagnostics...
+2025-11-06 01:52:04,008 - documentation_system.main_system - INFO - Diagnostics completed - Overall healthy: True, Issues: 0
+2025-11-06 01:52:04,009 - documentation_system.main_system - INFO - Adding problem: Sample Problem (severity: Minor)
+2025-11-06 01:52:04,010 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:52:04,011 - documentation_system.main_system - INFO - Problem added successfully: Sample Problem (ID: ceb1a535)
+2025-11-06 01:52:04,011 - documentation_system.main_system - INFO - Progress: Added problem: Sample Problem
+2025-11-06 01:52:04,011 - documentation_system.main_system - INFO - Registering component: DocumentationSystem
+2025-11-06 01:52:04,013 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:52:04,013 - documentation_system.main_system - INFO - Component registered successfully: DocumentationSystem
+2025-11-06 01:52:04,014 - documentation_system.main_system - INFO - Progress: Registered component: DocumentationSystem
+2025-11-06 01:53:06,415 - documentation_system.main_system - INFO - Using default configuration
+2025-11-06 01:53:06,568 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:53:06,570 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\problems
+2025-11-06 01:53:06,571 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\documents
+2025-11-06 01:53:06,573 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\maintenance_reports
+2025-11-06 01:53:06,578 - documentation_system.main_system - INFO - Error propagation setup completed
+2025-11-06 01:53:06,579 - documentation_system.main_system - INFO - Documentation System initialized with 10 components
+2025-11-06 01:53:06,580 - documentation_system.main_system - INFO - Starting documentation system initialization (force_recreate=False)
+2025-11-06 01:53:06,581 - documentation_system.main_system - INFO - Creating documentation folder structure...
+2025-11-06 01:53:06,581 - documentation_system.managers.structure_manager - INFO - Creating documentation folder structure...
+2025-11-06 01:53:06,584 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta
+2025-11-06 01:53:06,585 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates
+2025-11-06 01:53:06,586 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 01:53:06,587 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs
+2025-11-06 01:53:06,588 - documentation_system.managers.structure_manager - INFO - All required directories created successfully
+2025-11-06 01:53:06,589 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/01_current_problems.md
+2025-11-06 01:53:06,589 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/02_functional_components.md
+2025-11-06 01:53:06,590 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/03_run_manual.md
+2025-11-06 01:53:06,591 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/04_code_orientation.md
+2025-11-06 01:53:06,592 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/05_system_description.md
+2025-11-06 01:53:06,592 - documentation_system.managers.structure_manager - INFO - Root documentation file already exists: README.md
+2025-11-06 01:53:06,593 - documentation_system.managers.structure_manager - INFO - Root documentation file already exists: documentation.md
+2025-11-06 01:53:06,594 - documentation_system.managers.structure_manager - INFO - Root documentation file already exists: progress.md
+2025-11-06 01:53:06,595 - documentation_system.managers.structure_manager - INFO - Root documentation file already exists: TableOfContent.md
+2025-11-06 01:53:06,595 - documentation_system.managers.structure_manager - INFO - Documentation folder structure created successfully
+2025-11-06 01:53:06,595 - documentation_system.main_system - INFO - Documentation structure created successfully
+2025-11-06 01:53:06,595 - documentation_system.main_system - INFO - Creating template files...
+2025-11-06 01:53:06,596 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates
+2025-11-06 01:53:06,597 - documentation_system.managers.template_engine - INFO - Template already exists: implementation_template
+2025-11-06 01:53:06,598 - documentation_system.managers.template_engine - INFO - Template already exists: component_template
+2025-11-06 01:53:06,598 - documentation_system.managers.template_engine - INFO - Template already exists: progress_entry_template
+2025-11-06 01:53:06,599 - documentation_system.main_system - INFO - Template files created successfully
+2025-11-06 01:53:06,599 - documentation_system.main_system - INFO - Creating initial documentation files...
+2025-11-06 01:53:06,599 - documentation_system.main_system - WARNING - Could not ensure problems document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:53:06,599 - documentation_system.main_system - WARNING - Could not ensure components document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:53:06,600 - documentation_system.main_system - WARNING - Could not ensure run_manual document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:53:06,600 - documentation_system.main_system - WARNING - Could not ensure code_orientation document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:53:06,600 - documentation_system.main_system - WARNING - Could not ensure system_description document exists: 1 validation error for Document
+content
+  Input should be a valid string [type=string_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-11-06 01:53:06,600 - documentation_system.main_system - INFO - Initial documents: 0 created/verified, 5 failed
+2025-11-06 01:53:06,601 - documentation_system.main_system - INFO - Running initial system health check...
+2025-11-06 01:53:06,603 - documentation_system.main_system - INFO - Health check completed: 5/5 components healthy
+2025-11-06 01:53:06,603 - documentation_system.main_system - INFO - Setting up automatic update triggers...
+2025-11-06 01:53:06,603 - documentation_system.main_system - INFO - Documentation system initialization completed successfully
+2025-11-06 01:53:06,610 - documentation_system.main_system - INFO - Running comprehensive system diagnostics...
+2025-11-06 01:53:06,612 - documentation_system.main_system - INFO - Diagnostics completed - Overall healthy: True, Issues: 0
+2025-11-06 01:53:06,614 - documentation_system.main_system - INFO - Adding problem: Sample Problem (severity: Minor)
+2025-11-06 01:53:06,616 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 01:53:06,616 - documentation_system.main_system - INFO - Problem added successfully: Sample Problem (ID: 946d7cde)
+2025-11-06 01:53:06,616 - documentation_system.main_system - INFO - Progress: Added problem: Sample Problem
+2025-11-06 01:53:06,617 - documentation_system.main_system - INFO - Registering component: DocumentationSystem
+2025-11-06 01:53:06,618 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 01:53:06,619 - documentation_system.main_system - INFO - Component registered successfully: DocumentationSystem
+2025-11-06 01:53:06,620 - documentation_system.main_system - INFO - Progress: Registered component: DocumentationSystem
+2025-11-06 02:11:57,976 - documentation_system.main_system - INFO - Using default configuration
+2025-11-06 02:11:58,073 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 02:11:58,074 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\problems
+2025-11-06 02:11:58,075 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\documents
+2025-11-06 02:11:58,076 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive\maintenance_reports
+2025-11-06 02:11:58,077 - documentation_system.main_system - INFO - Error propagation setup completed
+2025-11-06 02:11:58,078 - documentation_system.main_system - INFO - Documentation System initialized with 11 components
+2025-11-06 02:11:58,080 - documentation_system.main_system - INFO - Starting documentation system initialization (force_recreate=False)
+2025-11-06 02:11:58,081 - documentation_system.main_system - INFO - Creating documentation folder structure...
+2025-11-06 02:11:58,081 - documentation_system.managers.structure_manager - INFO - Creating documentation folder structure...
+2025-11-06 02:11:58,082 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta
+2025-11-06 02:11:58,082 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates
+2025-11-06 02:11:58,084 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\archive
+2025-11-06 02:11:58,086 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs
+2025-11-06 02:11:58,087 - documentation_system.managers.structure_manager - INFO - All required directories created successfully
+2025-11-06 02:11:58,088 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/01_current_problems.md
+2025-11-06 02:11:58,088 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/02_functional_components.md
+2025-11-06 02:11:58,092 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/03_run_manual.md
+2025-11-06 02:11:58,093 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/04_code_orientation.md
+2025-11-06 02:11:58,095 - documentation_system.managers.structure_manager - INFO - Documentation file already exists: docs-meta/05_system_description.md
+2025-11-06 02:11:58,097 - documentation_system.managers.structure_manager - INFO - Root documentation file already exists: README.md
+2025-11-06 02:11:58,100 - documentation_system.managers.structure_manager - INFO - Root documentation file already exists: documentation.md
+2025-11-06 02:11:58,101 - documentation_system.managers.structure_manager - INFO - Root documentation file already exists: progress.md
+2025-11-06 02:11:58,103 - documentation_system.managers.structure_manager - INFO - Root documentation file already exists: TableOfContent.md
+2025-11-06 02:11:58,104 - documentation_system.managers.structure_manager - INFO - Documentation folder structure created successfully
+2025-11-06 02:11:58,104 - documentation_system.main_system - INFO - Documentation structure created successfully
+2025-11-06 02:11:58,105 - documentation_system.main_system - INFO - Creating template files...
+2025-11-06 02:11:58,105 - documentation_system.managers.filesystem_manager - INFO - Created directory: C:\Users\robma\Desktop\Dirigant AI\docs-meta\templates
+2025-11-06 02:11:58,106 - documentation_system.managers.template_engine - INFO - Template already exists: implementation_template
+2025-11-06 02:11:58,107 - documentation_system.managers.template_engine - INFO - Template already exists: component_template
+2025-11-06 02:11:58,112 - documentation_system.managers.template_engine - INFO - Template already exists: progress_entry_template
+2025-11-06 02:11:58,112 - documentation_system.main_system - INFO - Template files created successfully
+2025-11-06 02:11:58,113 - documentation_system.main_system - INFO - Performing migration and initial population...
+2025-11-06 02:11:58,116 - documentation_system.migration - INFO - Starting full migration and initialization process...
+2025-11-06 02:11:58,116 - documentation_system.migration - INFO - Detecting existing documentation files...
+2025-11-06 02:11:58,118 - documentation_system.migration - INFO - Detected 10 documentation files across 4 categories
+2025-11-06 02:11:58,118 - documentation_system.migration - INFO - Starting documentation migration...
+2025-11-06 02:11:58,125 - documentation_system.migration - INFO - Documentation migration completed. Success: True
+2025-11-06 02:11:58,167 - documentation_system.migration - INFO - Discovered 7 components from project structure
+2025-11-06 02:11:58,167 - documentation_system.migration - INFO - Populating initial documentation with current project state...
+2025-11-06 02:11:58,169 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 02:11:58,170 - documentation_system.migration - INFO - Populated components documentation with 7 components
+2025-11-06 02:11:58,172 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 02:11:58,172 - documentation_system.migration - INFO - Populated problems documentation
+2025-11-06 02:11:58,175 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\03_run_manual.md
+2025-11-06 02:11:58,176 - documentation_system.migration - INFO - Populated run manual documentation
+2025-11-06 02:11:58,178 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\04_code_orientation.md
+2025-11-06 02:11:58,179 - documentation_system.migration - INFO - Populated code orientation documentation
+2025-11-06 02:11:58,183 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\05_system_description.md
+2025-11-06 02:11:58,183 - documentation_system.migration - INFO - Populated system description documentation
+2025-11-06 02:11:58,183 - documentation_system.migration - INFO - Initial documentation population completed successfully
+2025-11-06 02:11:58,184 - documentation_system.migration - INFO - Full migration completed. Success: True
+2025-11-06 02:11:58,184 - documentation_system.migration - INFO - Migration summary: 10 files detected, 10 migrated, 7 components discovered, 0 problems found, 0 errors
+2025-11-06 02:11:58,184 - documentation_system.main_system - INFO - Migration and initial population completed successfully
+2025-11-06 02:11:58,185 - documentation_system.main_system - INFO - Migration summary: 10 files detected, 7 components discovered, 0 problems found
+2025-11-06 02:11:58,187 - documentation_system.main_system - INFO - Running initial system health check...
+2025-11-06 02:11:58,190 - documentation_system.main_system - INFO - Health check completed: 5/5 components healthy
+2025-11-06 02:11:58,190 - documentation_system.main_system - INFO - Setting up automatic update triggers...
+2025-11-06 02:11:58,190 - documentation_system.main_system - INFO - Documentation system initialization completed successfully
+2025-11-06 02:11:58,207 - documentation_system.main_system - INFO - Running comprehensive system diagnostics...
+2025-11-06 02:11:58,219 - documentation_system.main_system - INFO - Diagnostics completed - Overall healthy: True, Issues: 0
+2025-11-06 02:11:58,222 - documentation_system.main_system - INFO - Adding problem: Sample Problem (severity: Minor)
+2025-11-06 02:11:58,226 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\01_current_problems.md
+2025-11-06 02:11:58,227 - documentation_system.main_system - INFO - Problem added successfully: Sample Problem (ID: fe7896d9)
+2025-11-06 02:11:58,228 - documentation_system.main_system - INFO - Progress: Added problem: Sample Problem
+2025-11-06 02:11:58,230 - documentation_system.main_system - INFO - Registering component: DocumentationSystem
+2025-11-06 02:11:58,233 - documentation_system.managers.filesystem_manager - INFO - Wrote file: C:\Users\robma\Desktop\Dirigant AI\docs-meta\02_functional_components.md
+2025-11-06 02:11:58,234 - documentation_system.main_system - INFO - Component registered successfully: DocumentationSystem
+2025-11-06 02:11:58,235 - documentation_system.main_system - INFO - Progress: Registered component: DocumentationSystem

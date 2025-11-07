@@ -1,0 +1,10 @@
+# Dirigent AI specific requirements
+crewai>=0.28.0
+crewai-tools>=0.1.0
+pydantic>=2.0.0
+PyYAML>=6.0.0
+python-dateutil>=2.8.0
+
+# Optional but recommended for enhanced functionality
+markdown>=3.4.0
+typing-extensions>=4.0.0

@@ -1,0 +1,34 @@
+I want to create a comprehensive interactive gamebook about a space explorer named Captain Maya Chen who discovers an ancient alien artifact on the mysterious planet Kepler-442b. This should be a complex, multi-layered narrative that tests the system's ability to handle creative content generation, research integration, and structured output formatting.
+
+DETAILED REQUIREMENTS:
+
+Story Structure:
+- Create an engaging prologue that establishes Maya's background as a xenoarchaeologist
+- Develop at least 8 interconnected story branches with meaningful consequences
+- Include 4 distinct endings: heroic success, tragic sacrifice, mysterious transformation, and cautionary retreat
+- Each branch should have 3-5 decision points with 2-3 choices each
+- Implement a consequence system where early choices affect later options
+
+Content Requirements:
+- Research real exoplanet Kepler-442b characteristics and incorporate scientific accuracy
+- Create detailed descriptions of alien technology based on current theoretical frameworks
+- Develop a consistent alien culture with unique customs, language elements, and technology
+- Include character progression where Maya's skills and knowledge evolve based on player choices
+- Add inventory/resource management elements (oxygen, equipment, alien artifacts)
+
+Technical Specifications:
+- Format as a structured gamebook with numbered sections (001-100)
+- Each section should be 150-300 words
+- Include clear choice formatting: "Turn to section X if you choose Y"
+- Add a decision tree diagram showing all possible paths
+- Create a character sheet template for tracking Maya's status
+- Include a glossary of alien terms and scientific concepts
+
+Output Format:
+- Main gamebook text file with all story sections
+- Separate decision tree visualization (text-based flowchart)
+- Character sheet template
+- Glossary document
+- Quick-start guide for players
+
+This vibe tests: creative writing, scientific research integration, complex structured output, multi-document generation, and systematic organization of interconnected content.

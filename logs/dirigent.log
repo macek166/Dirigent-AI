@@ -1,0 +1,97 @@
+2025-11-07 04:15:27,130 - __main__ - ERROR - Environment validation failed
+2025-11-07 04:16:22,936 - dirigent_ai.main - ERROR - Environment validation failed
+2025-11-07 04:16:51,397 - dirigent_ai.main - INFO - System diagnostics displayed
+2025-11-07 04:16:51,398 - dirigent_ai.main - INFO - Loaded vibe content (222 characters)
+2025-11-07 04:16:51,399 - dirigent_ai.skeleton_runner - INFO - Starting Dirigent AI workflow
+2025-11-07 04:16:51,400 - dirigent_ai.main - ERROR - Workflow failed: System health check failed
+2025-11-07 04:17:49,770 - dirigent_ai.main - INFO - System diagnostics displayed
+2025-11-07 04:17:49,772 - dirigent_ai.main - INFO - Loaded vibe content (222 characters)
+2025-11-07 04:17:49,772 - dirigent_ai.skeleton_runner - INFO - Starting Dirigent AI workflow
+2025-11-07 04:17:49,774 - dirigent_ai.skeleton_runner - INFO - Loaded vibe content (222 characters)
+2025-11-07 04:17:49,774 - dirigent_ai.skeleton_runner - INFO - Calling Kiro Dirigent Agent
+2025-11-07 04:17:49,775 - dirigent_ai.kiro_interface - INFO - Attempt 1/4 to contact Kiro agent
+2025-11-07 04:17:49,775 - dirigent_ai.kiro_interface - INFO - Sending vibe to Kiro Dirigent Agent
+2025-11-07 04:17:50,284 - dirigent_ai.kiro_interface - INFO - Received YAML response from Dirigent Agent
+2025-11-07 04:17:50,285 - dirigent_ai.kiro_interface - INFO - Successfully received valid YAML from Kiro agent
+2025-11-07 04:17:50,286 - dirigent_ai.skeleton_runner - INFO - Successfully received YAML configuration from Dirigent Agent
+2025-11-07 04:17:50,288 - dirigent_ai.skeleton_runner - INFO - Creating crew from YAML configuration
+2025-11-07 04:17:50,291 - dirigent_ai.yaml_config - INFO - Successfully parsed YAML content
+2025-11-07 04:17:50,291 - dirigent_ai.yaml_config - INFO - Configuration validated: 2 agents, 2 tasks
+2025-11-07 04:17:50,292 - dirigent_ai.yaml_config - INFO - Agent 'research_agent' assigned tools: ['web_search', 'website_scraper', 'file_reader']
+2025-11-07 04:17:50,535 - dirigent_ai.yaml_config - INFO - Created agent: research_agent
+2025-11-07 04:17:50,536 - dirigent_ai.yaml_config - INFO - Agent 'content_creator' assigned tools: ['file_reader', 'doc_writer']
+2025-11-07 04:17:50,784 - dirigent_ai.yaml_config - INFO - Created agent: content_creator
+2025-11-07 04:17:50,784 - dirigent_ai.yaml_config - INFO - Created 2 agents
+2025-11-07 04:17:50,785 - dirigent_ai.yaml_config - INFO - Created task for agent: research_agent
+2025-11-07 04:17:50,786 - dirigent_ai.yaml_config - INFO - Created task for agent: content_creator
+2025-11-07 04:17:50,786 - dirigent_ai.yaml_config - INFO - Created 2 tasks
+2025-11-07 04:17:50,803 - dirigent_ai.yaml_config - INFO - Created crew with 2 agents and 2 tasks
+2025-11-07 04:17:50,803 - dirigent_ai.skeleton_runner - INFO - YAML validated successfully: 2 agents, 2 tasks
+2025-11-07 04:17:50,803 - dirigent_ai.skeleton_runner - INFO - Skipping crew execution (execute_crew=False)
+2025-11-07 04:17:50,805 - dirigent_ai.main - INFO - Workflow completed successfully
+2025-11-07 04:18:13,506 - dirigent_ai.main - INFO - Loaded vibe content (47 characters)
+2025-11-07 04:18:13,507 - dirigent_ai.skeleton_runner - INFO - Starting Dirigent AI workflow
+2025-11-07 04:18:13,507 - dirigent_ai.skeleton_runner - INFO - Loaded vibe content (47 characters)
+2025-11-07 04:18:13,507 - dirigent_ai.skeleton_runner - INFO - Calling Kiro Dirigent Agent
+2025-11-07 04:18:13,508 - dirigent_ai.kiro_interface - INFO - Attempt 1/4 to contact Kiro agent
+2025-11-07 04:18:13,508 - dirigent_ai.kiro_interface - INFO - Sending vibe to Kiro Dirigent Agent
+2025-11-07 04:18:14,009 - dirigent_ai.kiro_interface - INFO - Received YAML response from Dirigent Agent
+2025-11-07 04:18:14,009 - dirigent_ai.kiro_interface - INFO - Successfully received valid YAML from Kiro agent
+2025-11-07 04:18:14,010 - dirigent_ai.skeleton_runner - INFO - Successfully received YAML configuration from Dirigent Agent
+2025-11-07 04:18:14,011 - dirigent_ai.skeleton_runner - INFO - Creating crew from YAML configuration
+2025-11-07 04:18:14,013 - dirigent_ai.yaml_config - INFO - Successfully parsed YAML content
+2025-11-07 04:18:14,013 - dirigent_ai.yaml_config - INFO - Configuration validated: 2 agents, 2 tasks
+2025-11-07 04:18:14,013 - dirigent_ai.yaml_config - INFO - Agent 'research_agent' assigned tools: ['web_search', 'website_scraper', 'file_reader']
+2025-11-07 04:18:14,263 - dirigent_ai.yaml_config - INFO - Created agent: research_agent
+2025-11-07 04:18:14,264 - dirigent_ai.yaml_config - INFO - Agent 'content_creator' assigned tools: ['file_reader', 'doc_writer']
+2025-11-07 04:18:14,459 - dirigent_ai.yaml_config - INFO - Created agent: content_creator
+2025-11-07 04:18:14,460 - dirigent_ai.yaml_config - INFO - Created 2 agents
+2025-11-07 04:18:14,461 - dirigent_ai.yaml_config - INFO - Created task for agent: research_agent
+2025-11-07 04:18:14,461 - dirigent_ai.yaml_config - INFO - Created task for agent: content_creator
+2025-11-07 04:18:14,461 - dirigent_ai.yaml_config - INFO - Created 2 tasks
+2025-11-07 04:18:14,465 - dirigent_ai.yaml_config - INFO - Created crew with 2 agents and 2 tasks
+2025-11-07 04:18:14,466 - dirigent_ai.skeleton_runner - INFO - YAML validated successfully: 2 agents, 2 tasks
+2025-11-07 04:18:14,466 - dirigent_ai.skeleton_runner - INFO - Executing crew...
+2025-11-07 04:18:14,467 - dirigent_ai.yaml_config - INFO - Successfully parsed YAML content
+2025-11-07 04:18:14,468 - dirigent_ai.yaml_config - INFO - Configuration validated: 2 agents, 2 tasks
+2025-11-07 04:18:14,468 - dirigent_ai.yaml_config - INFO - Agent 'research_agent' assigned tools: ['web_search', 'website_scraper', 'file_reader']
+2025-11-07 04:18:14,664 - dirigent_ai.yaml_config - INFO - Created agent: research_agent
+2025-11-07 04:18:14,664 - dirigent_ai.yaml_config - INFO - Agent 'content_creator' assigned tools: ['file_reader', 'doc_writer']
+2025-11-07 04:18:14,861 - dirigent_ai.yaml_config - INFO - Created agent: content_creator
+2025-11-07 04:18:14,861 - dirigent_ai.yaml_config - INFO - Created 2 agents
+2025-11-07 04:18:14,862 - dirigent_ai.yaml_config - INFO - Created task for agent: research_agent
+2025-11-07 04:18:14,862 - dirigent_ai.yaml_config - INFO - Created task for agent: content_creator
+2025-11-07 04:18:14,863 - dirigent_ai.yaml_config - INFO - Created 2 tasks
+2025-11-07 04:18:14,866 - dirigent_ai.yaml_config - INFO - Created crew with 2 agents and 2 tasks
+2025-11-07 04:18:14,866 - dirigent_ai.skeleton_runner - INFO - Starting monitored crew execution
+2025-11-07 04:18:14,867 - dirigent_ai.crew_manager - INFO - Starting YAML-based crew execution workflow
+2025-11-07 04:18:14,868 - dirigent_ai.yaml_config - INFO - Successfully parsed YAML content
+2025-11-07 04:18:14,868 - dirigent_ai.yaml_config - INFO - Configuration validated: 2 agents, 2 tasks
+2025-11-07 04:18:14,868 - dirigent_ai.crew_manager - ERROR - YAML configuration error: Circular dependency detected in tasks: ['task_1']
+2025-11-07 04:18:14,868 - dirigent_ai.skeleton_runner - INFO - Crew execution completed in 0.40 seconds
+2025-11-07 04:18:14,869 - dirigent_ai.main - INFO - Workflow completed successfully
+2025-11-07 04:19:18,932 - dirigent_ai.main - INFO - System diagnostics displayed
+2025-11-07 04:19:18,934 - dirigent_ai.main - INFO - Loaded vibe content (49 characters)
+2025-11-07 04:19:18,934 - dirigent_ai.skeleton_runner - INFO - Starting Dirigent AI workflow
+2025-11-07 04:19:18,934 - dirigent_ai.skeleton_runner - INFO - Loaded vibe content (49 characters)
+2025-11-07 04:19:18,934 - dirigent_ai.skeleton_runner - INFO - Calling Kiro Dirigent Agent
+2025-11-07 04:19:18,935 - dirigent_ai.kiro_interface - INFO - Attempt 1/4 to contact Kiro agent
+2025-11-07 04:19:18,935 - dirigent_ai.kiro_interface - INFO - Sending vibe to Kiro Dirigent Agent
+2025-11-07 04:19:19,450 - dirigent_ai.kiro_interface - INFO - Received YAML response from Dirigent Agent
+2025-11-07 04:19:19,450 - dirigent_ai.kiro_interface - INFO - Successfully received valid YAML from Kiro agent
+2025-11-07 04:19:19,451 - dirigent_ai.skeleton_runner - INFO - Successfully received YAML configuration from Dirigent Agent
+2025-11-07 04:19:19,452 - dirigent_ai.skeleton_runner - INFO - Creating crew from YAML configuration
+2025-11-07 04:19:19,454 - dirigent_ai.yaml_config - INFO - Successfully parsed YAML content
+2025-11-07 04:19:19,454 - dirigent_ai.yaml_config - INFO - Configuration validated: 2 agents, 2 tasks
+2025-11-07 04:19:19,454 - dirigent_ai.yaml_config - INFO - Agent 'research_agent' assigned tools: ['web_search', 'website_scraper', 'file_reader']
+2025-11-07 04:19:19,702 - dirigent_ai.yaml_config - INFO - Created agent: research_agent
+2025-11-07 04:19:19,702 - dirigent_ai.yaml_config - INFO - Agent 'content_creator' assigned tools: ['file_reader', 'doc_writer']
+2025-11-07 04:19:20,000 - dirigent_ai.yaml_config - INFO - Created agent: content_creator
+2025-11-07 04:19:20,000 - dirigent_ai.yaml_config - INFO - Created 2 agents
+2025-11-07 04:19:20,000 - dirigent_ai.yaml_config - INFO - Created task for agent: research_agent
+2025-11-07 04:19:20,001 - dirigent_ai.yaml_config - INFO - Created task for agent: content_creator
+2025-11-07 04:19:20,001 - dirigent_ai.yaml_config - INFO - Created 2 tasks
+2025-11-07 04:19:20,004 - dirigent_ai.yaml_config - INFO - Created crew with 2 agents and 2 tasks
+2025-11-07 04:19:20,004 - dirigent_ai.skeleton_runner - INFO - YAML validated successfully: 2 agents, 2 tasks
+2025-11-07 04:19:20,005 - dirigent_ai.skeleton_runner - INFO - Skipping crew execution (execute_crew=False)
+2025-11-07 04:19:20,005 - dirigent_ai.main - INFO - Workflow completed successfully
